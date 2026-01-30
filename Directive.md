@@ -24,7 +24,7 @@ Shellcheck directives allow you to control how `shellcheck` works, and can be ad
    # Suggest ${VAR} in place of $VAR
    enable=require-variable-braces
    ```
-1. and/Or as comments inside individual script files:
+1. and/or as comments inside individual script files:
 
 	```sh
 	hexToAscii() {
@@ -34,9 +34,9 @@ Shellcheck directives allow you to control how `shellcheck` works, and can be ad
 	```
 
 Directives that replace or are immediately after the shebang apply to the entire script.\
-Otherwise, they are scoped to the command that follows it. _(including compound commands like function definitions, loops and case statements)_
+Otherwise, they are scoped to the command that follows it _(including compound commands like function definitions, loops, and case statements)_.
 
-- A directive may only be applied to a complete command, and can not be used immediately preceding an `else` block or individual `case` branch:
+- A directive may only be applied to a complete command and can not be used immediately preceding an `else` block or individual `case` branch:
 
 	```sh
 	# Directive VALID here, applies to whole `case`
@@ -97,7 +97,7 @@ s
 Unless the `--norc` option is used;
 - `shellcheck` will look for a file named `.shellcheckrc` or `shellcheckrc` _(note without the dot)_,\
 in the script's directory and each parent directory of that.\
-If it is not found there, it will look for it in the user's `HOME` directory (fe. `~/.shellcheckrc`),\
+If it is not found there, `shellcheck` will look for it in the user's `HOME` directory (i.e., `~/.shellcheckrc`),\
 followed by the `XDG config` directory.\
 (usually `~/.config/shellcheckrc` on Unix, or `%APPDATA%/shellcheckrc` on Windows)
 
