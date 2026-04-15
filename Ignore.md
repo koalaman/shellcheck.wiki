@@ -19,6 +19,7 @@ You can pass multiple errors to [[directive]]:
 # shellcheck disable=SC2116,SC2086
 hash=$(echo ${hash})    # trim spaces
 ```
+- NB: Directives only apply to the first in a series of concatenated, e.g., in `command1; command2; command3`, only `command1` is affected by a `# shellcheck disable=SC####` directive.
 
 ### Ignoring errors in one specific run
 
