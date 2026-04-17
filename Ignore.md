@@ -19,7 +19,7 @@ You can pass multiple errors to [[directive]]:
 # shellcheck disable=SC2116,SC2086
 hash=$(echo ${hash})    # trim spaces
 ```
-- NB: As noted in bug report [3448](https://github.com/koalaman/shellcheck/issues/3448) directives only apply to the first in a concatenated series, e.g., in `command1; command2; command3`, only `command1` is affected by a `# shellcheck disable=SC####` directive.
+- NB: As noted in bug report [3448](https://github.com/koalaman/shellcheck/issues/3448) directives only apply to the first of a concatenated series, e.g., in `command1; command2; command3`, only `command1` is affected by a `# shellcheck disable=SC####` directive.
 
 ### Ignoring errors in one specific run
 
