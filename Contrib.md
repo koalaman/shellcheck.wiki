@@ -83,7 +83,7 @@ This function and keymap add the ability to auto-insert the appropriate `shellch
 
 (define-key flycheck-error-list-mode-map (kbd "d") #'shellcheck-disable-error-at-point)
 ```
-If you are interested in a version that can handle multiple flycheck checkers, this code has been updated. See [here](https://github.com/matthewpersico/emacs.taps/blob/a1503fc9b8dfc2afb423aabd4b4ba5c089261a16/after-init.el#L354).
+If you are interested in a version that can handle multiple flycheck checkers, this code has been updated. See [here](https://github.com/matthewpersico/emacs.taps/blob/main/after-init.el). Search for flycheck-disable-error-at-point.
 
 ### JetBrains Webstorm Integration
 
