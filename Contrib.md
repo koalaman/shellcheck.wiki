@@ -36,7 +36,7 @@ No modification of my editor settings was needed for this to integrate (I checke
 exec docker run --rm -v "$(cygpath -aw .):/mnt" koalaman/shellcheck:stable "$@"
 ```
 
-### Emacs auto-fix script
+### Emacs auto-disable script
 
 By [@matthewpersico](https://github.com/matthewpersico)
 
