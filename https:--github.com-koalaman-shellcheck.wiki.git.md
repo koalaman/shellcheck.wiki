@@ -1,4 +1,4 @@
-- [`shellcheck` directives](#shellcheck-directives)
+### - [`shellcheck` directives](#shellcheck-directives)
 	- [Documenting directive use](#documenting-directive-use)
 	- [`.shellcheckrc` file](#shellcheckrc-file)
 	- [Supported directives](#supported-directives)
