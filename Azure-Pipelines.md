@@ -16,9 +16,9 @@ $ shellcheck $(find $(pwd)/myscripts/ -name "*.sh")
 ```
 
 
-## Example pipeline
+## Example Pipeline
 
-Copy the following YAML to run ShellCheck in Azure Pipelines against all `*.sh` files in the current directory:
+Copy the following yaml to run ShellCheck in Azure Pipelines against all *.sh files in the current directory:
 
 ```yaml
 trigger:
