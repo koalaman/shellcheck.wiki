@@ -15,8 +15,7 @@ test:
     image: koalaman/shellcheck-alpine:latest
     stage: test
     before_script:
-    - apk update
-    - apk add git
+    - apk add --no-cache git
     script:
     - git ls-files --exclude='*.sh' --ignored -c -z | xargs -0r shellcheck
 ```
@@ -28,8 +27,7 @@ test:
     image: koalaman/shellcheck-alpine:latest
     stage: test
     before_script:
-    - apk update
-    - apk add gawk git
+    - apk add --no-cache gawk git
     script:
     - git ls-files -c -z | xargs -0 gawk -vORS='\0' 'FNR==1 && /^#!.*sh/ { print FILENAME }' | xargs -0r shellcheck
 ```
